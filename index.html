@@ -9,7 +9,7 @@
 <meta property="og:title" content="Туризм Узбекистана — хаб между Европой и Азией">
 <meta property="og:description" content="Маршруты Великого шёлкового пути, инвестиции и транспортная логистика. Стратегия до 2030 года.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://uzbekistan-hub.ru/">
+<meta property="og:url" content="https://margaritashcherbak.github.io/uzbekistan-tourism/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23006b76'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23C99A2C'>У</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -560,22 +560,24 @@ function toggleExtra(btn){const x=btn.nextElementSibling;x.classList.toggle('sho
 // form
 function submitForm(e){
   e.preventDefault();
+  ym(114925182, 'reachGoal', 'request');   
   document.getElementById('formOk').classList.add('show');
   document.getElementById('leadForm').reset();
   toast('Спасибо! Заявка принята');
   return false;
 }
 </script>
-  <!-- Цели Яндекс.Метрики -->
+<!-- Цели Яндекс.Метрики -->
 <script>
+// Клик по кнопке «Построить маршрут» (точное совпадение, чтобы меню не считалось)
 document.addEventListener('click', function (e) {
   var el = e.target.closest('a, button');
   if (!el) return;
   var text = (el.textContent || '').trim().toLowerCase();
-  var href = el.getAttribute('href') || '';
-  if (text.indexOf('маршрут') !== -1) {
+  if (text === 'построить маршрут') {
     ym(114925182, 'reachGoal', 'request');
   }
+  var href = el.getAttribute('href') || '';
   if (text.indexOf('путеводитель') !== -1 || /\.(pdf|docx?|xlsx?|zip)$/i.test(href)) {
     ym(114925182, 'reachGoal', 'download_guide');
   }
