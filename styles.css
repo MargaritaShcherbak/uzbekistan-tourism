@@ -40,7 +40,7 @@ nav a.active{background:var(--gold);color:var(--teal-deep);font-weight:600}
 /* ============ HERO ============ */
 .hero{
   position:relative;
-  background:url("images/samarkand.jpg") center 30%/cover no-repeat var(--teal-deep);
+  background:url("images/samarkand.webp") center 30%/cover no-repeat var(--teal-deep);
   color:#fff;
   padding:120px 0;
   text-align:center;
