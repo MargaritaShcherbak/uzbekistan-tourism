@@ -190,7 +190,6 @@ footer a:hover{color:var(--gold)}
   .tl-row{flex-direction:column}
   .tl-month{flex:auto}
   .form-row{grid-template-columns:1fr}
-  .scheme{flex-direction:column}
 }
 @media(max-width:560px){
   .stats{grid-template-columns:1fr}
