@@ -1,588 +1,194 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Туризм Узбекистана — хаб между Европой и Азией | Шёлковый путь</title>
-<meta name="description" content="Стратегия развития туризма Узбекистана до 2030 года: Самарканд, Бухара, Хива. Безвизовый режим, прямые рейсы, скоростные поезда. Планируйте путешествие!">
-<meta name="keywords" content="туризм Узбекистан, туры в Самарканд, путешествие в Узбекистан, виза в Узбекистан, тур по Великому шёлковому пути, Узбекистан туристический хаб, Uzbekistan travel, Silk Road tours, Samarkand trip, visa-free Uzbekistan">
-<meta property="og:title" content="Туризм Узбекистана — хаб между Европой и Азией">
-<meta property="og:description" content="Маршруты Великого шёлкового пути, инвестиции и транспортная логистика. Стратегия до 2030 года.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://margaritashcherbak.github.io/uzbekistan-tourism/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23006b76'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23C99A2C'>У</text></svg>">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{
-  --teal:#006b76; --teal-dark:#004c55; --teal-deep:#013b42;
-  --gold:#C99A2C; --gold-light:#e0b556; --sand:#F7F1E5; --sand-dark:#EFE6D3;
-  --ink:#1c2b2e; --muted:#5d6b6d; --white:#fff;
-  --shadow:0 12px 34px rgba(0,60,66,.14);
-  --radius:18px;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:'Montserrat',Arial,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6;overflow-x:hidden}
-h1,h2,h3,.serif{font-family:'Playfair Display','Montserrat',serif}
-img{max-width:100%;display:block}
-a{color:inherit;text-decoration:none}
-.container{max-width:1180px;margin:0 auto;padding:0 24px}
-section{padding:88px 0}
-.section-head{text-align:center;margin-bottom:52px}
-.section-head .eyebrow{display:inline-block;letter-spacing:.22em;font-size:12px;font-weight:700;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
-.section-head h2{font-size:clamp(28px,4vw,44px);line-height:1.15}
-.section-head p{max-width:640px;margin:16px auto 0;color:var(--muted)}
-.ornament{width:120px;height:10px;margin:18px auto 0;background:
-  radial-gradient(circle at 50% 50%, var(--gold) 0 4px, transparent 5px) center/10px 10px,
-  linear-gradient(var(--gold),var(--gold)) center/60px 2px no-repeat;
-}
-
-/* ===== header ===== */
-header{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(0,107,118,.92);backdrop-filter:blur(8px);transition:background .3s,box-shadow .3s}
-header.scrolled{background:rgba(0,76,85,.97);box-shadow:0 4px 20px rgba(0,40,45,.25)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:700;font-size:19px;white-space:nowrap}
-.brand .logo{width:40px;height:40px;border-radius:50%;background:var(--gold);display:grid;place-items:center;color:var(--teal-deep);font-family:'Playfair Display',serif;font-size:22px;font-weight:800}
-.nav-links{display:flex;gap:4px;list-style:none}
-.nav-links a{display:block;padding:10px 14px;color:rgba(255,255,255,.88);font-size:14px;font-weight:600;border-radius:10px;transition:.2s}
-.nav-links a:hover,.nav-links a.active{color:#fff;background:rgba(255,255,255,.12)}
-.nav-right{display:flex;align-items:center;gap:10px}
-.lang{position:relative}
-.lang-btn{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;padding:8px 14px;border-radius:24px;font-size:13px;font-weight:700;cursor:pointer;transition:.2s}
-.lang-btn:hover{background:rgba(255,255,255,.24)}
-.lang-menu{position:absolute;top:calc(100% + 8px);right:0;background:#fff;border-radius:12px;box-shadow:var(--shadow);min-width:170px;padding:6px;display:none;overflow:hidden}
-.lang.open .lang-menu{display:block}
-.lang-menu button{display:flex;justify-content:space-between;width:100%;padding:9px 12px;background:none;border:0;font-size:14px;cursor:pointer;border-radius:8px;font-family:inherit}
-.lang-menu button:hover{background:var(--sand)}
-.lang-menu button b{color:var(--teal)}
-.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
-.burger span{display:block;width:24px;height:2.5px;background:#fff;margin:5px 0;border-radius:2px;transition:.3s}
-.burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
-.burger.open span:nth-child(2){opacity:0}
-.burger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
-
-/* ===== hero ===== */
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;color:#fff;padding:140px 24px 120px;background:linear-gradient(160deg,#013b42 0%,#006b76 55%,#0d5f63 100%)}
-.hero .bg{position:absolute;inset:0;background-image:url("https://commons.wikimedia.org/wiki/Special:FilePath/Registan%20square%20%28Samarkand%29.jpg?width=1600");background-size:cover;background-position:center;opacity:.55;filter:saturate(1.05)}
-.hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(1,40,45,.55) 0%,rgba(1,40,45,.35) 45%,rgba(0,60,66,.75) 100%)}
-.hero .inner{position:relative;max-width:880px}
-.hero .eyebrow{letter-spacing:.3em;font-size:13px;font-weight:700;text-transform:uppercase;color:var(--gold-light);margin-bottom:26px}
-.hero h1{font-size:clamp(38px,6.4vw,76px);line-height:1.08;font-weight:800;text-shadow:0 4px 30px rgba(0,20,20,.5)}
-.hero .lead{margin:26px auto 40px;font-size:clamp(16px,2vw,20px);max-width:640px;color:rgba(255,255,255,.92)}
-.hero .btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:16px 36px;border-radius:40px;font-weight:700;font-size:15px;cursor:pointer;border:0;transition:.25s;font-family:inherit}
-.btn-gold{background:var(--gold);color:#231602;box-shadow:0 8px 24px rgba(201,154,44,.35)}
-.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
-.btn-ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
-.btn-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff}
-.scroll-cue{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:#fff;opacity:.85;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
-.scroll-cue .mouse{width:26px;height:42px;border:2px solid rgba(255,255,255,.75);border-radius:14px;position:relative}
-.scroll-cue .mouse::after{content:'';position:absolute;left:50%;top:8px;width:4px;height:8px;border-radius:3px;background:#fff;transform:translateX(-50%);animation:wheel 1.6s infinite}
-@keyframes wheel{0%{opacity:1;top:8px}70%{opacity:0;top:22px}100%{opacity:0;top:8px}}
-
-/* ===== reveal ===== */
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
-.reveal.on{opacity:1;transform:none}
-
-/* ===== strategy ===== */
-#strategy{background:#fff}
-.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.stat{background:var(--sand);border-radius:var(--radius);padding:30px 22px;text-align:center;border-bottom:4px solid var(--gold)}
-.stat .num{font-family:'Playfair Display',serif;font-size:clamp(30px,3.4vw,44px);font-weight:800;color:var(--teal)}
-.stat .lbl{margin-top:8px;font-size:13.5px;color:var(--muted);font-weight:600}
-.goals{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px}
-.goal{padding:28px 24px;border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);border:1px solid #eee}
-.goal .ic{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--teal),#0a8a94);display:grid;place-items:center;font-size:24px;margin-bottom:16px}
-.goal h3{font-size:18px;margin-bottom:8px}
-.goal p{font-size:14px;color:var(--muted)}
-
-/* ===== routes ===== */
-#routes{background:var(--sand-dark)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-.card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.3s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(0,60,66,.2)}
-.card .ph{height:210px;background:linear-gradient(135deg,var(--teal) 0%,var(--teal-dark) 60%,#0d7a80 100%);position:relative;overflow:hidden}
-.card .ph::before{content:'';position:absolute;inset:0;background:
-  radial-gradient(circle at 78% 22%, rgba(224,181,86,.5) 0 60px, transparent 61px),
-  radial-gradient(circle at 18% 82%, rgba(255,255,255,.12) 0 90px, transparent 91px)}
-.card .ph img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1;transition:.5s}
-.card:hover .ph img{transform:scale(1.06)}
-.card .tag{position:absolute;top:14px;left:14px;z-index:2;background:var(--gold);color:#231602;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:20px}
-.card .body{padding:24px 24px 28px;flex:1;display:flex;flex-direction:column}
-.card h3{font-size:22px;margin-bottom:8px}
-.card .sub{font-size:12.5px;font-weight:700;color:var(--gold);letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
-.card p{font-size:14px;color:var(--muted);flex:1}
-.card .more{margin-top:18px;font-weight:700;color:var(--teal);font-size:14px;cursor:pointer;background:none;border:0;text-align:left;padding:0;font-family:inherit}
-.card .more:hover{color:var(--gold)}
-.card .extra{display:none;margin-top:12px;font-size:13.5px;color:var(--ink);background:var(--sand);border-radius:12px;padding:14px}
-.card .extra.show{display:block}
-
-/* ===== logistics ===== */
-#logistics{background:linear-gradient(150deg,var(--teal-deep),var(--teal));color:#fff}
-#logistics .section-head p{color:rgba(255,255,255,.8)}
-.logi{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.logi .item{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:var(--radius);padding:28px 22px;transition:.25s}
-.logi .item:hover{background:rgba(255,255,255,.15);transform:translateY(-4px)}
-.logi .ic{font-size:34px;margin-bottom:14px}
-.logi h3{font-size:17px;margin-bottom:8px;color:#fff}
-.logi p{font-size:13.5px;color:rgba(255,255,255,.82)}
-.logi .big{display:block;font-size:26px;font-weight:800;color:var(--gold-light);margin-bottom:6px}
-.train-line{margin-top:52px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:26px 30px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
-.train-line .stop{font-weight:800;font-size:17px}
-.train-line .track{flex:1;min-width:160px;height:3px;background:rgba(255,255,255,.3);border-radius:3px;position:relative}
-.train-line .track::after{content:'🚄';position:absolute;top:-16px;left:10%;font-size:26px;animation:ride 7s linear infinite}
-@keyframes ride{0%{left:2%}100%{left:93%}}
-.train-line .time{color:var(--gold-light);font-weight:700;white-space:nowrap}
-
-/* ===== partners ===== */
-#partners{background:#fff}
-.partner-cols{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.pcol{border-radius:var(--radius);padding:36px 32px;border:1px solid #eee;box-shadow:var(--shadow)}
-.pcol h3{font-size:24px;margin-bottom:6px}
-.pcol .cap{color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
-.pcol ul{list-style:none;margin:18px 0 26px}
-.pcol li{padding:9px 0 9px 30px;position:relative;font-size:14.5px;color:var(--muted);border-bottom:1px dashed #eee}
-.pcol li::before{content:'✦';position:absolute;left:2px;color:var(--gold)}
-.pcol.teal{background:linear-gradient(160deg,var(--teal),var(--teal-deep));color:#fff;border:0}
-.pcol.teal li{color:rgba(255,255,255,.85);border-color:rgba(255,255,255,.15)}
-
-/* ===== news ===== */
-#news{background:var(--sand-dark)}
-.news-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);padding:26px}
-.news-card .date{font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
-.news-card h3{font-size:19px;margin:10px 0}
-.news-card p{font-size:14px;color:var(--muted)}
-.news-card a{display:inline-block;margin-top:14px;font-weight:700;color:var(--teal);font-size:14px}
-.news-card a:hover{color:var(--gold)}
-
-/* ===== contacts ===== */
-#contacts{background:linear-gradient(150deg,var(--teal-deep),var(--teal));color:#fff}
-.contact-wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
-.contact-info h2{font-size:clamp(26px,3.6vw,40px);margin-bottom:16px}
-.contact-info p{color:rgba(255,255,255,.85);margin-bottom:26px}
-.c-line{display:flex;gap:14px;align-items:center;padding:10px 0;font-size:15px}
-.c-line .ic{width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.12);display:grid;place-items:center;font-size:18px}
-form.card-form{background:#fff;border-radius:var(--radius);padding:34px;color:var(--ink);box-shadow:var(--shadow)}
-.field{margin-bottom:18px}
-.field label{display:block;font-size:13px;font-weight:700;margin-bottom:7px;color:var(--ink)}
-.field input,.field select,.field textarea{width:100%;padding:13px 16px;border:1.5px solid #dcd6c8;border-radius:12px;font-size:14.5px;font-family:inherit;background:#fbfaf6;transition:.2s;color:var(--ink)}
-.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--teal);background:#fff}
-.field textarea{resize:vertical;min-height:96px}
-.form-ok{display:none;background:#eaf7f2;border:1.5px solid #9fd8bf;color:#0b6b45;padding:16px;border-radius:12px;font-weight:600;margin-top:14px}
-.form-ok.show{display:block}
-
-/* ===== footer ===== */
-footer{background:var(--teal-deep);color:rgba(255,255,255,.75);padding:56px 0 30px}
-.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:34px;margin-bottom:36px}
-footer h4{color:#fff;font-size:15px;margin-bottom:14px}
-footer ul{list-style:none}
-footer li{margin-bottom:8px;font-size:14px}
-footer a:hover{color:var(--gold-light)}
-.socials{display:flex;gap:10px;margin-top:14px}
-.socials a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:16px;transition:.2s}
-.socials a:hover{background:var(--gold);color:#231602}
-.f-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:13px}
-
-/* ===== toast ===== */
-#toast{position:fixed;bottom:28px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;padding:14px 26px;border-radius:30px;font-size:14px;font-weight:600;opacity:0;transition:.4s;z-index:200;box-shadow:var(--shadow);max-width:90vw;text-align:center}
-#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-
-/* ===== responsive ===== */
-@media(max-width:1000px){
-  .grid-4,.goals,.logi{grid-template-columns:repeat(2,1fr)}
-  .cards{grid-template-columns:repeat(2,1fr)}
-  .f-grid{grid-template-columns:1fr 1fr}
-}
-@media(max-width:760px){
-  section{padding:64px 0}
-  .nav-links{position:fixed;inset:72px 0 auto 0;background:rgba(0,76,85,.98);flex-direction:column;padding:20px 24px 28px;display:none;box-shadow:0 20px 40px rgba(0,30,30,.4)}
-  .nav-links.open{display:flex}
-  .nav-links a{padding:14px;font-size:16px}
-  .burger{display:block}
-  .cards,.grid-4,.goals,.logi,.partner-cols,.contact-wrap{grid-template-columns:1fr}
-  .f-grid{grid-template-columns:1fr}
-  .cards .card:nth-child(n){grid-column:auto}
-  .cards{grid-template-columns:1fr}
-}
-</style>
-  <!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114925182', 'ym');
-
-    ym(114925182, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/114925182" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Туризм Узбекистана — хаб между Европой и Азией | Шёлковый путь</title>
+  <meta name="description" content="Стратегия развития туризма Узбекистана до 2030 года: Самарканд, Бухара, Хива. Безвизовый режим, прямые рейсы, скоростные поезда. Планируйте путешествие!">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-
-<!-- ================= HEADER ================= -->
-<header id="top">
-  <div class="container nav">
-    <a class="brand" href="#hero"><span class="logo">У</span>Туризм Узбекистана</a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#hero" class="active">Главная</a></li>
-      <li><a href="#strategy">Стратегия — 2030</a></li>
-      <li><a href="#routes">Маршруты</a></li>
-      <li><a href="#logistics">Логистика</a></li>
-      <li><a href="#partners">Партнёрам</a></li>
-      <li><a href="#news">Новости</a></li>
-      <li><a href="#contacts">Обратная связь</a></li>
-    </ul>
-    <div class="nav-right">
-      <div class="lang" id="lang">
-        <button class="lang-btn" onclick="toggleLang(event)">🌐 Русский ▾</button>
-        <div class="lang-menu">
-          <button onclick="pickLang('RU','Русский')">Русский <b>RU</b></button>
-          <button onclick="pickLang('EN','English')">English <b>EN</b></button>
-          <button onclick="pickLang('DE','Deutsch')">Deutsch <b>DE</b></button>
-          <button onclick="pickLang('ZH','中文')">中文 <b>ZH</b></button>
-          <button onclick="pickLang('FR','Français')">Français <b>FR</b></button>
-          <button onclick="pickLang('AR','العربية')">العربية <b>AR</b></button>
-        </div>
+<header>
+  <div class="wrap head-in">
+    <a class="logo" href="index.html"><span class="logo-mark">У</span>Туризм Узбекистана</a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <nav id="nav">
+      <ul>
+<li><a href="index.html" class="active">Главная</a></li>
+<li><a href="strategy.html">Стратегия — 2030</a></li>
+<li><a href="routes.html">Маршруты</a></li>
+<li><a href="logistics.html">Логистика</a></li>
+<li><a href="partners.html">Партнёрам</a></li>
+<li><a href="news.html">Новости</a></li>
+<li><a href="contacts.html">Обратная связь</a></li>
+      </ul>
+    </nav>
+    <div class="lang" id="lang">
+      <button class="lang-btn" id="langBtn">🌐 Русский ▾</button>
+      <div class="lang-menu">
+        <a href="#">Русский RU</a>
+        <a href="#">English EN</a>
+        <a href="#">Deutsch DE</a>
+        <a href="#">中文 ZH</a>
+        <a href="#">Français FR</a>
+        <a href="#">العربية AR</a>
       </div>
-      <button class="burger" id="burger" aria-label="Меню" onclick="toggleMenu()"><span></span><span></span><span></span></button>
     </div>
   </div>
 </header>
-
-<!-- ================= HERO ================= -->
-<section class="hero" id="hero">
-  <div class="bg"></div>
-  <div class="veil"></div>
-  <div class="inner">
-    <div class="eyebrow">Узбекистан · Великий шёлковый путь</div>
-    <h1>Узбекистан — сердце<br>Шёлкового пути</h1>
-    <p class="lead">Национальная стратегия развития туризма до 2030 года: маршруты, инвестиционный климат и транспортная логистика между Европой и Азией.</p>
-    <div class="btns">
-      <button class="btn btn-gold" onclick="go('#contacts')">Построить маршрут</button>
-      <button class="btn btn-ghost" onclick="go('#strategy')">Стратегия — 2030</button>
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <p class="kicker">Узбекистан · Великий шёлковый путь</p>
+      <h1>Узбекистан — сердце<br>Шёлкового пути</h1>
+      <p>Национальная стратегия развития туризма до 2030 года: маршруты, инвестиционный климат и транспортная логистика между Европой и Азией.</p>
+      <a class="btn" href="routes.html#builder" data-goal="request">Построить маршрут</a>
+      <a class="btn btn-outline" href="strategy.html">Стратегия — 2030</a>
+      <span class="scroll-hint">листайте вниз</span>
     </div>
-  </div>
-  <a class="scroll-cue" href="#strategy" aria-label="Прокрутить вниз"><span class="mouse"></span>листайте вниз</a>
-</section>
+  </section>
 
-<!-- ================= STRATEGY ================= -->
-<section id="strategy">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Шёлковый путь 2.0</span>
+  <section>
+    <div class="wrap center">
+      <p class="badge">Шёлковый путь 2.0</p>
       <h2>Стратегия развития туризма — 2030</h2>
-      <p>Концепция «Шёлковый путь 2.0»: современный минимализм и орнаментальное наследие Узбекистана. Страна открывается миру как туристический хаб между Европой и Азией.</p>
-      <div class="ornament"></div>
+      <p class="lede">Концепция «Шёлковый путь 2.0»: современный минимализм и орнаментальное наследие Узбекистана. Страна открывается миру как туристический хаб между Европой и Азией.</p>
+      <div class="stats">
+        <div class="stat"><b>90+</b><span>стран — безвизовый въезд</span></div>
+        <div class="stat"><b>250 км/ч</b><span>скоростной поезд Afrosiyob</span></div>
+        <div class="stat"><b>2 750</b><span>лет истории Самарканда</span></div>
+        <div class="stat"><b>7</b><span>объектов Всемирного наследия ЮНЕСКО</span></div>
+      </div>
+      <p style="margin-top:24px"><a href="strategy.html">Подробнее о стратегии →</a></p>
     </div>
-    <div class="grid-4">
-      <div class="stat reveal"><div class="num" data-target="90">0</div><div class="lbl">стран — безвизовый въезд</div></div>
-      <div class="stat reveal"><div class="num" data-target="8">0</div><div class="lbl">объектов Всемирного наследия ЮНЕСКО</div></div>
-      <div class="stat reveal"><div class="num" data-target="250">0</div><div class="lbl">км/ч — скоростной поезд Afrosiyob</div></div>
-      <div class="stat reveal"><div class="num" data-target="2750">0</div><div class="lbl">лет истории Самарканда</div></div>
-    </div>
-    <div class="goals">
-      <div class="goal reveal"><div class="ic">🎯</div><h3>Рост турпотока</h3><p>Увеличение числа визитов из Европы и Азии, рост глубины просмотра и конверсии сайта в заявки.</p></div>
-      <div class="goal reveal"><div class="ic">🕌</div><h3>Маршруты наследия</h3><p>Сквозные маршруты «Самарканд — Бухара — Хива» по следам Великого шёлкового пути.</p></div>
-      <div class="goal reveal"><div class="ic">✈️</div><h3>Транспортный хаб</h3><p>Прямые рейсы, скоростные поезда и упрощение пограничных процедур между двумя частями света.</p></div>
-      <div class="goal reveal"><div class="ic">💼</div><h3>Инвестиции</h3><p>Привлечение операторов, отельеров и инвесторов в туристическую инфраструктуру (B2B и B2G).</p></div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= ROUTES ================= -->
-<section id="routes">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Направления</span>
+  <section style="background:var(--sand-dark)">
+    <div class="wrap center">
+      <p class="badge">Направления</p>
       <h2>Жемчужины Шёлкового пути</h2>
-      <p>Пять направлений, из которых складываются маршруты любого путешествия — от классических трёх дней до глубокой экспедиции.</p>
-      <div class="ornament"></div>
+      <p class="lede">Пять направлений, из которых складываются маршруты любого путешествия — от классических трёх дней до глубокой экспедиции.</p>
     </div>
-    <div class="cards">
-      <article class="card reveal">
-        <div class="ph"><span class="tag">ЮНЕСКО</span><img src="https://uzbekistan.travel/storage/app/media/uploaded-files/samarkand-uzbekistan-kupol-mechet-ploshchad.png" alt="Площадь Регистан в Самарканде — три медресе и голубые купола" loading="lazy" onerror="this.remove()"></div>
-        <div class="body">
-          <h3>Самарканд</h3><div class="sub">Сердце Шёлкового пути</div>
-          <p>Площадь Регистан с тремя медресе, мавзолей Гур-Эмир и обсерватория Улугбека. Город, которому больше 2 750 лет.</p>
-          <button class="more" onclick="toggleExtra(this)">Подробнее ↓</button>
-          <div class="extra">Обязательные точки: Регистан, Гур-Эмир, Шахи-Зинда, Сиабский базар. Оптимально — 2 дня. Добираться поездом Afrosiyob из Ташкента — около 2 часов.</div>
-        </div>
-      </article>
-      <article class="card reveal">
-        <div class="ph"><span class="tag">Музей под открытым небом</span><img src="https://cdn2.tu-tu.ru/image/pagetree_node_data/1/ea6539a20d01c218da1eadb25b42f703/" alt="Минарет Пойи-Калон в Бухаре" loading="lazy" onerror="this.remove()"></div>
-        <div class="body">
-          <h3>Бухара</h3><div class="sub">Город 140 минаретов</div>
-          <p>Более 140 памятников: минарет Пойи-Калон XII века, ансамбль Ляби-Хауз, мавзолей Исмаила Самани. Исторический центр — под защитой ЮНЕСКО.</p>
-          <button class="more" onclick="toggleExtra(this)">Подробнее ↓</button>
-          <div class="extra">Бухара компактна: старый город обходится пешком. Вечером — чайхана у Ляби-Хауза. Из Самарканда — 4 часа на поезде или 6 на машине.</div>
-        </div>
-      </article>
-      <article class="card reveal">
-        <div class="ph"><span class="tag">ЮНЕСКО · 1990</span><img src="https://uzbekistan.travel/storage/app/media/Rasmlar/Xorazm/cropped-images/ichan-qala-7-0-0-0-0-1738670741.jpg" alt="Недостроенный бирюзовый минарет Кальта-Минар в Хиве" loading="lazy" onerror="this.remove()"></div>
-        <div class="body">
-          <h3>Хива</h3><div class="sub">Город-легенда Хорезма</div>
-          <p>Ичан-Кала — музей под открытым небом за крепостной стеной: медресе, минарет Кальта-Минар, дворец Куня-Арк.</p>
-          <button class="more" onclick="toggleExtra(this)">Подробнее ↓</button>
-          <div class="extra">Хива — финальная точка классического маршрута. Удобно приехать на поезде Ургенч—Хива и улететь из аэропорта Ургенча.</div>
-        </div>
-      </article>
-      <article class="card reveal">
-        <div class="ph"><span class="tag">Столица</span><img src="https://avatars.mds.yandex.net/get-altay/14092818/2a0000019370d99240c05025c1325879766c/L_height" alt="Современный вид Ташкента" loading="lazy" onerror="this.remove()"></div>
-        <div class="body">
-          <h3>Ташкент</h3><div class="sub">Ворота в страну</div>
-          <p>Мегаполис на 3 млн человек: мозаики метро-музея, базар Чорсу, модернистская архитектура из списка ЮНЕСКО и гастрономический район Чиланзар.</p>
-          <button class="more" onclick="toggleExtra(this)">Подробнее ↓</button>
-          <div class="extra">Главный транспортный хаб: международный аэропорт, ж/д вокзал для Afrosiyob. Старт любого маршрута по стране.</div>
-        </div>
-      </article>
-      <article class="card reveal">
-        <div class="ph"><span class="tag">Ремёсла</span><img src="https://marakandatravel.asia/wp-content/uploads/2019/11/3-5-city.jpg" alt="Шёлковые ткани Ферганской долины" loading="lazy" onerror="this.remove()"></div>
-        <div class="body">
-          <h3>Ферганская долина</h3><div class="sub">Шёлк, керамика, ремёсла</div>
-          <p>Маргилан — родина шёлка и икатной ткани, Риштан — синяя керамика, Коканд — ханский дворец Худояр-хана.</p>
-          <button class="more" onclick="toggleExtra(this)">Подробнее ↓</button>
-          <div class="extra">Гастрономический и ремесленный маршрут: мастерские шёлка, гончарные кварталы, плов в Коканде. Хорошо сочетается с горами и автопутешествием.</div>
-        </div>
-      </article>
-      <article class="card reveal" style="background:linear-gradient(160deg,var(--teal),var(--teal-deep));color:#fff;justify-content:center">
-        <div class="body" style="padding:34px">
-          <h3 style="color:#fff">Соберите свой маршрут</h3>
-          <p style="color:rgba(255,255,255,.85)">Ответьте на три вопроса — и получите готовый план путешествия с логистикой и лучшими точками.</p>
-          <button class="btn btn-gold" style="margin-top:18px" onclick="go('#contacts')">Построить маршрут</button>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= LOGISTICS ================= -->
-<section id="logistics">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow" style="color:var(--gold-light)">Логистика</span>
-      <h2 style="color:#fff">Дорога, которая стала проще</h2>
-      <p>Визы, рейсы и поезда: главное, что нужно знать перед путешествием.</p>
-      <div class="ornament"></div>
-    </div>
-    <div class="logi">
-      <div class="item reveal"><div class="ic">🛂</div><span class="big">90+</span><h3>Безвизовый режим</h3><p>Граждане более 90 стран посещают Узбекистан без визы до 30–60 дней. Для остальных — электронная виза за 15 минут.</p></div>
-      <div class="item reveal"><div class="ic">✈️</div><span class="big">100+</span><h3>Прямые рейсы</h3><p>Международный аэропорт Ташкента связан прямыми рейсами с крупнейшими городами Европы, Азии и России.</p></div>
-      <div class="item reveal"><div class="ic">🚄</div><span class="big">~2 ч</span><h3>Afrosiyob</h3><p>Скоростной поезд Ташкент — Самарканд — Бухара: комфортный вагон, Wi-Fi и вид на степи и сады за окном.</p></div>
-      <div class="item reveal"><div class="ic">🗺️</div><span class="big">3–7 дней</span><h3>Готовые маршруты</h3><p>Классический «Золотой тур»: Ташкент → Самарканд → Бухара → Хива. Расширенный — с Ферганской долиной.</p></div>
-    </div>
-    <div class="train-line reveal">
-      <span class="stop">Ташкент</span><span class="track"></span><span class="stop">Самарканд</span><span class="track"></span><span class="stop">Бухара</span>
-      <span class="time">≈ 2 ч · ≈ 4 ч</span>
-    </div>
-  </div>
-</section>
-
-<!-- ================= PARTNERS ================= -->
-<section id="partners">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">B2B · B2G</span>
-      <h2>Партнёрам и инвесторам</h2>
-      <p>Стратегия — 2030 открывает туристическую отрасль для операторов, отельеров и инвестиционных партнёров.</p>
-      <div class="ornament"></div>
-    </div>
-    <div class="partner-cols">
-      <div class="pcol reveal">
-        <div class="cap">Для туроператоров · B2B</div>
-        <h3>Работайте с рынком напрямую</h3>
-        <ul>
-          <li>Готовые пакетные маршруты под европейский и азиатский рынки</li>
-          <li>Fam-trips и ознакомительные туры для агентов</li>
-          <li>Программа лояльности и комиссии для партнёров</li>
-          <li>Поддержка на пяти языках, маркетинговые материалы</li>
-        </ul>
-        <button class="btn btn-gold" onclick="go('#contacts')">Направить запрос</button>
+    <div class="wrap grid g3" style="margin-top:36px">
+      <div class="card">
+        <span class="tag">ЮНЕСКО</span>
+        <span class="emoji">🕌</span>
+        <h3>Самарканд</h3>
+        <p style="color:var(--muted)">Площадь Регистан с тремя медресе, мавзолей Гур-Эмир и обсерватория Улугбека. Город, которому больше 2 750 лет.</p>
+        <p style="margin-top:14px"><a class="btn btn-sm" href="routes.html#samarkand">Подробнее →</a></p>
       </div>
-      <div class="pcol teal reveal">
-        <div class="cap" style="color:var(--gold-light)">Для инвесторов · B2G</div>
-        <h3 style="color:#fff">Инвестируйте в инфраструктуру</h3>
-        <ul>
-          <li>Отели, глэмпинги и объекты вокруг маршрутов наследия</li>
-          <li>Транспортные и логистические проекты между Европой и Азией</li>
-          <li>Господдержка и налоговые преференции туристических проектов</li>
-          <li>Единое окно сопровождения инвестиционных заявок</li>
-        </ul>
-        <button class="btn btn-gold" onclick="go('#contacts')">Получить презентацию</button>
+      <div class="card">
+        <span class="tag">Музей под открытым небом</span>
+        <span class="emoji">🏛️</span>
+        <h3>Бухара</h3>
+        <p style="color:var(--muted)">Более 140 памятников: минарет Пойи-Калон XII века, ансамбль Ляби-Хауз, мавзолей Исмаила Самани. Исторический центр — под защитой ЮНЕСКО.</p>
+        <p style="margin-top:14px"><a class="btn btn-sm" href="routes.html#bukhara">Подробнее →</a></p>
+      </div>
+      <div class="card">
+        <span class="tag">ЮНЕСКО · 1990</span>
+        <span class="emoji">🏰</span>
+        <h3>Хива</h3>
+        <p style="color:var(--muted)">Ичан-Кала — музей под открытым небом за крепостной стеной: медресе, минарет Кальта-Минар, дворец Куня-Арк.</p>
+        <p style="margin-top:14px"><a class="btn btn-sm" href="routes.html#khiva">Подробнее →</a></p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ================= NEWS ================= -->
-<section id="news">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Новости и медиа</span>
-      <h2>Что происходит в туризме Узбекистана</h2>
-      <div class="ornament"></div>
-    </div>
-    <div class="cards">
-      <article class="news-card reveal"><span class="date">Новость</span><h3>Презентация «Шёлковый путь 2.0» на ITB Berlin</h3><p>На ведущей туристической выставке Европы Узбекистан представил обновлённые маршруты и инвестиционные предложения до 2030 года.</p><a href="#contacts" onclick="toast('Материал готовится к публикации — оставьте заявку, и мы пришлём его на почту')">Читать →</a></article>
-      <article class="news-card reveal"><span class="date">Логистика</span><h3>Afrosiyob расширяет маршрутную сеть</h3><p>Скоростные поезда связывают Ташкент, Самарканд и Бухару; следующая цель программы — выход на Хорезм и Хиву.</p><a href="#contacts" onclick="toast('Материал готовится к публикации — оставьте заявку, и мы пришлём его на почту')">Читать →</a></article>
-      <article class="news-card reveal"><span class="date">Медиа</span><h3>Путеводитель по Шёлковому пути</h3><p>Бесплатный путеводитель: пять направлений, логистика, календарь событий и советы путешественнику.</p><a href="uzbekistan-guide.pdf" onclick="toast('Если файл не скачался — он приложен рядом с сайтом')">Скачать PDF ↓</a></article>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CONTACTS ================= -->
-<section id="contacts">
-  <div class="container contact-wrap">
-    <div class="contact-info reveal">
-      <span class="eyebrow" style="color:var(--gold-light)">Обратная связь</span>
-      <h2>Построим маршрут вместе</h2>
-      <p>Оставьте заявку: предложим маршрут путешествия, пришлём путеводитель или материалы для партнёрства.</p>
-      <div class="c-line"><span class="ic">✉️</span> hello@uzbekistan-hub.ru</div>
-      <div class="c-line"><span class="ic">📞</span> +998 (71) 200-00-00</div>
-      <div class="c-line"><span class="ic">📍</span> Ташкент, Узбекистан</div>
-      <div class="socials">
-        <a href="#contacts" onclick="toast('Соцсети проекта скоро откроются')" aria-label="Telegram">✈️</a>
-        <a href="#contacts" onclick="toast('Соцсети проекта скоро откроются')" aria-label="Instagram">📷</a>
-        <a href="#contacts" onclick="toast('Соцсети проекта скоро откроются')" aria-label="YouTube">▶️</a>
+    <div class="wrap grid g2" style="margin-top:24px">
+      <div class="card">
+        <span class="tag">Столица</span>
+        <span class="emoji">🌃</span>
+        <h3>Ташкент</h3>
+        <p style="color:var(--muted)">Мегаполис на 3 млн человек: мозаики метро-музея, базар Чорсу, модернистская архитектура и гастрономический район Чиланзар.</p>
+        <p style="margin-top:14px"><a class="btn btn-sm" href="routes.html#tashkent">Подробнее →</a></p>
+      </div>
+      <div class="card">
+        <span class="tag">Ремёсла</span>
+        <span class="emoji">🧵</span>
+        <h3>Ферганская долина</h3>
+        <p style="color:var(--muted)">Маргилан — родина шёлка и икатной ткани, Риштан — синяя керамика, Коканд — ханский дворец Худояр-хана.</p>
+        <p style="margin-top:14px"><a class="btn btn-sm" href="routes.html#fergana">Подробнее →</a></p>
       </div>
     </div>
-    <form class="card-form reveal" id="leadForm" onsubmit="return submitForm(event)">
-      <div class="field"><label for="f-name">Имя</label><input id="f-name" type="text" placeholder="Как к вам обращаться" required></div>
-      <div class="field"><label for="f-mail">E-mail</label><input id="f-mail" type="email" placeholder="you@example.com" required></div>
-      <div class="field"><label for="f-goal">Цель обращения</label>
-        <select id="f-goal">
-          <option>Планирую путешествие</option>
-          <option>Подписка на новости</option>
-          <option>Скачать путеводитель</option>
-          <option>Партнёрство (туроператор)</option>
-          <option>Инвестиции (B2B/B2G)</option>
-        </select>
-      </div>
-      <div class="field"><label for="f-msg">Сообщение</label><textarea id="f-msg" placeholder="Расскажите, что вам интересно"></textarea></div>
-      <button class="btn btn-gold" type="submit" style="width:100%">Отправить заявку</button>
-      <div class="form-ok" id="formOk">✅ Заявка отправлена! Мы свяжемся с вами в течение одного рабочего дня.</div>
-    </form>
-  </div>
-</section>
+    <div class="wrap center" style="margin-top:30px">
+      <a class="btn" href="routes.html">Все маршруты</a>
+    </div>
+  </section>
 
-<!-- ================= FOOTER ================= -->
+  <section>
+    <div class="wrap">
+      <div class="grid g3">
+        <div class="card">
+          <span class="emoji">🛂</span>
+          <h3>Визы и въезд</h3>
+          <p style="color:var(--muted)">Граждане более 90 стран посещают Узбекистан без визы до 30–60 дней. Для остальных — электронная виза за 15 минут.</p>
+          <p style="margin-top:14px"><a href="logistics.html">Подробнее о логистике →</a></p>
+        </div>
+        <div class="card">
+          <span class="emoji">💼</span>
+          <h3>Партнёрам и инвесторам</h3>
+          <p style="color:var(--muted)">Стратегия — 2030 открывает туристическую отрасль для операторов, отельеров и инвестиционных партнёров (B2B и B2G).</p>
+          <p style="margin-top:14px"><a href="partners.html">Работать с нами →</a></p>
+        </div>
+        <div class="card">
+          <span class="emoji">📰</span>
+          <h3>Новости и медиа</h3>
+          <p style="color:var(--muted)">Выставки, запуск новых маршрутов Afrosiyob и бесплатный путеводитель по Шёлковому пути.</p>
+          <p style="margin-top:14px"><a href="news.html">Читать новости →</a></p>
+        </div>
+      </div>
+      <div class="cta-band" style="margin-top:40px">
+        <h2>Построим маршрут вместе</h2>
+        <p>Оставьте заявку: предложим маршрут путешествия, пришлём путеводитель или материалы для партнёрства.</p>
+        <a class="btn" href="contacts.html">Обратная связь</a>
+      </div>
+    </div>
+  </section>
+</main>
 <footer>
-  <div class="container">
-    <div class="f-grid">
-      <div>
-        <a class="brand" hhref="#hero" style="margin-bottom:16px"><span class="logo">У</span>Туризм Узбекистана</a>
-        <p style="font-size:14px">Информационный проект о стратегии развития туризма Узбекистана до 2030 года. Узбекистан как туристический хаб между Европой и Азией.</p>
-        <div class="socials">
-          <a href="#contacts" onclick="toast('Соцсети проекта скоро откроются')" aria-label="Telegram">✈️</a>
-          <a href="#contacts" onclick="toast('Соцсети проекта скоро откроются')" aria-label="Instagram">📷</a>
-          <a href="#contacts" onclick="toast('Соцсети проекта скоро откроются')" aria-label="YouTube">▶️</a>
-        </div>
-      </div>
-      <div>
-        <h4>Разделы</h4>
-        <ul>
-          <li><a href="#strategy">Стратегия — 2030</a></li>
-          <li><a href="#routes">Маршруты</a></li>
-          <li><a href="#logistics">Логистика</a></li>
-          <li><a href="#partners">Партнёрам</a></li>
-          <li><a href="#contacts">Обратная связь</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Языки сайта</h4>
-        <ul>
-          <li><a href="#top" onclick="toast('Вы на русской версии')">Русский</a></li>
-          <li><a href="#top" onclick="toast('English version is coming soon')">English</a></li>
-          <li><a href="#top" onclick="toast('Deutsche Version ist in Arbeit')">Deutsch</a></li>
-          <li><a href="#top" onclick="toast('中文版本即将上线')">中文</a></li>
-          <li><a href="#top" onclick="toast('La version française arrive bientôt')">Français</a></li>
-        </ul>
-      </div>
+  <div class="wrap foot-grid">
+    <div>
+      <a class="logo" href="index.html" style="margin-bottom:14px"><span class="logo-mark">У</span>Туризм Узбекистана</a>
+      <p style="font-size:.9rem;max-width:380px">Информационный проект о стратегии развития туризма Узбекистана до 2030 года. Узбекистан как туристический хаб между Европой и Азией.</p>
     </div>
-    <div class="f-bottom">
-      <span>© 2026 Узбекистан — туристический хаб. Учебный проект.</span>
+    <div>
+      <h4>Разделы</h4>
+      <ul>
+<li><a href="strategy.html">Стратегия — 2030</a></li>
+<li><a href="routes.html">Маршруты</a></li>
+<li><a href="logistics.html">Логистика</a></li>
+<li><a href="partners.html">Партнёрам</a></li>
+<li><a href="news.html">Новости</a></li>
+<li><a href="contacts.html">Обратная связь</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Языки сайта</h4>
+      <ul>
+        <li><a href="index.html">Русский</a></li>
+        <li><a href="#">English</a></li>
+        <li><a href="#">Deutsch</a></li>
+        <li><a href="#">中文</a></li>
+        <li><a href="#">Français</a></li>
+      </ul>
     </div>
   </div>
+  <div class="copy wrap">© 2026 Узбекистан — туристический хаб. Учебный проект.</div>
 </footer>
+<script src="script.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
 
-<div id="toast" role="status"></div>
-
-<script>
-// smooth anchors + header state
-function go(sel){document.querySelector(sel).scrollIntoView({behavior:'smooth'})}
-const header=document.querySelector('header');
-addEventListener('scroll',()=>header.classList.toggle('scrolled',scrollY>40));
-
-// burger
-function toggleMenu(){document.getElementById('navLinks').classList.toggle('open');document.getElementById('burger').classList.toggle('open')}
-document.querySelectorAll('.nav-links a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('navLinks').classList.remove('open');document.getElementById('burger').classList.remove('open')}));
-
-// active menu item
-const sections=[...document.querySelectorAll('section[id]')];
-addEventListener('scroll',()=>{
-  const y=scrollY+120;let cur=sections[0].id;
-  sections.forEach(s=>{if(y>=s.offsetTop)cur=s.id});
-  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
-});
-
-// language switcher
-function toggleLang(e){e.stopPropagation();document.getElementById('lang').classList.toggle('open')}
-document.addEventListener('click',()=>document.getElementById('lang').classList.remove('open'));
-function pickLang(code,name){
-  document.getElementById('lang').classList.remove('open');
-  document.querySelector('.lang-btn').innerHTML='🌐 '+name+' ▾';
-  if(code==='RU')toast('Вы на русской версии сайта');
-  else toast('Версия '+code+' готовится к запуску — оставьте заявку, чтобы получить новости о запуске');
-}
-
-// toast
-let toastTimer;
-function toast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),3200)}
-
-// reveal on scroll
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-// counters
-const cio=new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting)return;cio.unobserve(e.target);
-  const el=e.target,target=+el.dataset.target,dur=1600,t0=performance.now();
-  (function tick(now){const p=Math.min((now-t0)/dur,1);el.textContent=Math.round(target*(1-Math.pow(1-p,3))).toLocaleString('ru-RU');if(p<1)requestAnimationFrame(tick)})(t0);
-}),{threshold:.4});
-document.querySelectorAll('.stat .num').forEach(el=>cio.observe(el));
-
-// route "more" toggles
-function toggleExtra(btn){const x=btn.nextElementSibling;x.classList.toggle('show');btn.textContent=x.classList.contains('show')?'Свернуть ↑':'Подробнее ↓'}
-
-// form
-function submitForm(e){
-  e.preventDefault();
-  ym(114925182, 'reachGoal', 'request');   
-  document.getElementById('formOk').classList.add('show');
-  document.getElementById('leadForm').reset();
-  toast('Спасибо! Заявка принята');
-  return false;
-}
+   ym(114925182, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
 </script>
-<!-- Цели Яндекс.Метрики -->
-<script>
-// Клик по кнопке «Построить маршрут» (точное совпадение, чтобы меню не считалось)
-document.addEventListener('click', function (e) {
-  var el = e.target.closest('a, button');
-  if (!el) return;
-  var text = (el.textContent || '').trim().toLowerCase();
-  if (text === 'построить маршрут') {
-    ym(114925182, 'reachGoal', 'request');
-  }
-  var href = el.getAttribute('href') || '';
-  if (text.indexOf('путеводитель') !== -1 || /\.(pdf|docx?|xlsx?|zip)$/i.test(href)) {
-    ym(114925182, 'reachGoal', 'download_guide');
-  }
-});
-</script>
-<!-- /Цели Яндекс.Метрики -->
+<noscript><div><img src="https://mc.yandex.ru/watch/114925182" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
 </body>
 </html>

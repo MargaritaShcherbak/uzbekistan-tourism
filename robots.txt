@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://margaritashcherbak.github.io/uzbekistan-tourism/sitemap.xml

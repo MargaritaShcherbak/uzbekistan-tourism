@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обратная связь | Туризм Узбекистана</title>
+  <meta name="description" content="Свяжитесь с нами: заявка на маршрут, путеводитель по Шёлковому пути, сотрудничество для туроператоров и инвесторов.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap head-in">
+    <a class="logo" href="index.html"><span class="logo-mark">У</span>Туризм Узбекистана</a>
+    <button class="burger" id="burger" aria-label="Меню">☰</button>
+    <nav id="nav">
+      <ul>
+<li><a href="index.html">Главная</a></li>
+<li><a href="strategy.html">Стратегия — 2030</a></li>
+<li><a href="routes.html">Маршруты</a></li>
+<li><a href="logistics.html">Логистика</a></li>
+<li><a href="partners.html">Партнёрам</a></li>
+<li><a href="news.html">Новости</a></li>
+<li><a href="contacts.html" class="active">Обратная связь</a></li>
+      </ul>
+    </nav>
+    <div class="lang" id="lang">
+      <button class="lang-btn" id="langBtn">🌐 Русский ▾</button>
+      <div class="lang-menu">
+        <a href="#">Русский RU</a>
+        <a href="#">English EN</a>
+        <a href="#">Deutsch DE</a>
+        <a href="#">中文 ZH</a>
+        <a href="#">Français FR</a>
+        <a href="#">العربية AR</a>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero" style="padding:72px 0">
+    <div class="wrap hero-in">
+      <p class="kicker">Обратная связь</p>
+      <h1>Построим маршрут вместе</h1>
+      <p>Оставьте заявку: предложим маршрут путешествия, пришлём путеводитель или материалы для партнёрства.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid g2" style="align-items:start">
+      <div>
+        <div class="card" style="margin-bottom:20px">
+          <p>✉️ <b>hello@uzbekistan-hub.ru</b></p>
+        </div>
+        <div class="card" style="margin-bottom:20px">
+          <p>📞 <b>+998 (71) 200-00-00</b></p>
+        </div>
+        <div class="card">
+          <p>📍 <b>Ташкент, Узбекистан</b></p>
+        </div>
+      </div>
+      <form class="form-card" id="lead-form" style="margin-top:0">
+        <div class="form-row">
+          <div>
+            <label for="c-name">Имя</label>
+            <input type="text" id="c-name" name="name" required placeholder="Ваше имя">
+          </div>
+          <div>
+            <label for="c-email">E-mail</label>
+            <input type="email" id="c-email" name="email" required placeholder="you@example.com">
+          </div>
+        </div>
+        <label for="c-purpose">Цель обращения</label>
+        <select id="c-purpose" name="purpose">
+          <option>Построить маршрут</option>
+          <option>Получить путеводитель</option>
+          <option>Сотрудничество (B2B)</option>
+          <option>Инвестиции (B2G)</option>
+          <option>Другое</option>
+        </select>
+        <label for="c-msg">Сообщение</label>
+        <textarea id="c-msg" name="message" placeholder="Расскажите, что вас интересует"></textarea>
+        <p style="margin-top:22px"><button class="btn" type="submit">Отправить заявку</button></p>
+        <div class="form-ok">✅ Заявка отправлена! Мы свяжемся с вами в течение одного рабочего дня.</div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <a class="logo" href="index.html" style="margin-bottom:14px"><span class="logo-mark">У</span>Туризм Узбекистана</a>
+      <p style="font-size:.9rem;max-width:380px">Информационный проект о стратегии развития туризма Узбекистана до 2030 года. Узбекистан как туристический хаб между Европой и Азией.</p>
+    </div>
+    <div>
+      <h4>Разделы</h4>
+      <ul>
+<li><a href="strategy.html">Стратегия — 2030</a></li>
+<li><a href="routes.html">Маршруты</a></li>
+<li><a href="logistics.html">Логистика</a></li>
+<li><a href="partners.html">Партнёрам</a></li>
+<li><a href="news.html">Новости</a></li>
+<li><a href="contacts.html">Обратная связь</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Языки сайта</h4>
+      <ul>
+        <li><a href="index.html">Русский</a></li>
+        <li><a href="#">English</a></li>
+        <li><a href="#">Deutsch</a></li>
+        <li><a href="#">中文</a></li>
+        <li><a href="#">Français</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy wrap">© 2026 Узбекистан — туристический хаб. Учебный проект.</div>
+</footer>
+<script src="script.js"></script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+   m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+   ym(114925182, "init", {
+        clickmap:true,
+        trackLinks:true,
+        accurateTrackBounce:true,
+        webvisor:true
+   });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114925182" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</body>
+</html>
