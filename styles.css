@@ -38,17 +38,23 @@ nav a.active{background:var(--gold);color:var(--teal-deep);font-weight:600}
 .burger{display:none;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;font-size:1.3rem;padding:6px 12px;border-radius:6px;cursor:pointer}
 
 /* ============ HERO ============ */
-.hero{background:linear-gradient(135deg,var(--teal-deep) 0%,var(--teal) 55%,#17858d 100%);color:#fff;padding:96px 0;text-align:center;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(circle at 20% 30%,rgba(217,164,65,.18) 0 140px,transparent 141px),
-  radial-gradient(circle at 85% 70%,rgba(217,164,65,.12) 0 180px,transparent 181px)}
-.hero-in{position:relative}
-.kicker{letter-spacing:.25em;text-transform:uppercase;font-size:.8rem;color:var(--gold-dark);font-weight:700}
-.hero .kicker{color:var(--gold)}
-.hero h1{font-size:3rem;line-height:1.15;margin:16px 0}
-.hero p{max-width:660px;margin:0 auto 28px;color:#d7e6e4}
-.hero .btn{margin:6px}
-.scroll-hint{display:block;margin-top:36px;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.hero{
+  position:relative;
+  background:url("images/samarkand.jpg") center 30%/cover no-repeat var(--teal-deep);
+  color:#fff;
+  padding:120px 0;
+  text-align:center;
+  overflow:hidden;
+}
+/* тёмный слой поверх фото — даёт контраст тексту и кнопкам */
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(8,56,61,.78) 0%,rgba(8,56,61,.55) 45%,rgba(8,56,61,.85) 100%);
+}
+.hero-in{position:relative;z-index:1}
+
 
 /* ============ BUTTONS ============ */
 .btn{display:inline-block;background:var(--gold);color:var(--teal-deep);font-weight:700;padding:13px 28px;border-radius:30px;text-decoration:none;border:none;cursor:pointer;font-size:.95rem;transition:transform .15s,box-shadow .15s}
