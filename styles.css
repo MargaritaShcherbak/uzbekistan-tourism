@@ -40,13 +40,12 @@ nav a.active{background:var(--gold);color:var(--teal-deep);font-weight:600}
 /* ============ HERO ============ */
 .hero{
   position:relative;
-  background:url("images/samarkand.webp") center 30%/cover no-repeat var(--teal-deep);
+  background:url("samarkand.webp") center 30%/cover no-repeat var(--teal-deep);
   color:#fff;
   padding:120px 0;
   text-align:center;
   overflow:hidden;
 }
-/* тёмный слой поверх фото — даёт контраст тексту и кнопкам */
 .hero::before{
   content:"";
   position:absolute;
@@ -54,6 +53,13 @@ nav a.active{background:var(--gold);color:var(--teal-deep);font-weight:600}
   background:linear-gradient(180deg,rgba(8,56,61,.78) 0%,rgba(8,56,61,.55) 45%,rgba(8,56,61,.85) 100%);
 }
 .hero-in{position:relative;z-index:1}
+.kicker{letter-spacing:.25em;text-transform:uppercase;font-size:.8rem;color:var(--gold-dark);font-weight:700}
+.hero .kicker{color:var(--gold)}
+.hero h1{font-size:3rem;line-height:1.15;margin:16px 0}
+.hero p{max-width:660px;margin:0 auto 28px;color:#d7e6e4}
+.hero .btn{margin:6px}
+.scroll-hint{display:block;margin-top:36px;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+
 
 
 /* ============ BUTTONS ============ */
