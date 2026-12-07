@@ -566,5 +566,21 @@ function submitForm(e){
   return false;
 }
 </script>
+  <!-- Цели Яндекс.Метрики -->
+<script>
+document.addEventListener('click', function (e) {
+  var el = e.target.closest('a, button');
+  if (!el) return;
+  var text = (el.textContent || '').trim().toLowerCase();
+  var href = el.getAttribute('href') || '';
+  if (text.indexOf('маршрут') !== -1) {
+    ym(114925182, 'reachGoal', 'request');
+  }
+  if (text.indexOf('путеводитель') !== -1 || /\.(pdf|docx?|xlsx?|zip)$/i.test(href)) {
+    ym(114925182, 'reachGoal', 'download_guide');
+  }
+});
+</script>
+<!-- /Цели Яндекс.Метрики -->
 </body>
 </html>
